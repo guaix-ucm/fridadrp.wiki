@@ -1,4 +1,4 @@
-
+![FRIDA logo](http://www.astroscu.unam.mx/~alan/frida/logo-frida.png)
 # FRIDA Data Reduction Pipeline
 
 FRIDA (inFrared Imager and Dissector for Adaptative optics) is a second-generation instrument for the 10 m Gran Telescopio de Canarias (GTC) and the first proposed for working with its Adaptative Optics system.
