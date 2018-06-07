@@ -8,9 +8,8 @@ FRIDA will provide diffraction-limited imaging and integral field spectroscopy u
 ## The FRIDA collaboration
 
 FRIDA is being built by a team of scientists and engineers from a consortium of institutions in Mexico, Spain, the United States of America, and France:
-
-    * Universidad Nacional Autónoma de México.
-    * Instituto de Astrofísica de Canarias.
-    * University of Florida.
-    * Laboratoire d'Astrophysique - Observatoire Midi-Pyrénées.
-    * Universidad Complutense de Madrid. 
+* Universidad Nacional Autónoma de México.
+* Instituto de Astrofísica de Canarias.
+* University of Florida.
+* Laboratoire d'Astrophysique - Observatoire Midi-Pyrénées.
+* Universidad Complutense de Madrid. 
