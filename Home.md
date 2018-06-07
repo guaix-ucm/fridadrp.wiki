@@ -20,7 +20,7 @@ FRIDA has two observing capabilities: diffraction-limited near infrared (NIR) im
 
 For more details, visit the FRIDA home page at http://www.astroscu.unam.mx/~alan/frida/
 
-# The FRIDA DFP and DRP= 
+# The FRIDA DFP and DRP
 
 It is important to highlight the differences between the Data Factory Pipeline (DFP) and the Data Reduction Pipeline (DRP).
 
