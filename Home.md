@@ -18,4 +18,31 @@ FRIDA is being built by a team of scientists and engineers from a consortium of 
 The consortium is led by the Instituto de Astronomía of the Universidad Nacional Autónoma de México.
 FRIDA has two observing capabilities: diffraction-limited near infrared (NIR) imaging and integral field spectroscopy (IFS). The FRIDA integral field spectroscopy mode uses an image slicer.
 
-For more details, visit http://www.astroscu.unam.mx/~alan/frida/
+For more details, visit the FRIDA home page at http://www.astroscu.unam.mx/~alan/frida/
+
+# The FRIDA DFP and DRP= 
+
+It is important to highlight the differences between the Data Factory Pipeline (DFP) and the Data Reduction Pipeline (DRP).
+
+The main objectives of the '''FRIDA DFP''' are to:
+
+   * Provide a basic data reduction to the FRIDA data at the telescope to allow a quick look inspection of the images in real time and a basic quality assessment of the data during the run. Reduced data products will be temporarily stored in the GTC data archive, but will not be distributed to final users.
+   * Obtain basic quality control (QC) and monitoring data to check health of the instrument and its correct operation at the telescope.
+
+The main objective of the '''FRIDA DRP''' is to:
+ 
+   * Perform a complete and personalized reduction of FRIDA data at scientific level in laptops of final users.
+
+The FRIDA DFP and DRP shall be composed by a set of robust software tools and algorithms optimized for handling and reducing FRIDA NIR data, following certain Quality Assessment rules. Both pipelines will execute certain reduction recipes (RRs) based on the FRIDA Observing Modes (OMs), that will perform different levels of data reduction. Each pipeline is optimized for different tasks and will run in different environments: the DFP will be embedded in the GTC Control System (GCS), while the DRP shall be portable to a wide range of platforms and computers.
+
+The DFP will be executed at the GTC by telescope staff exclusively, whereas the DRP is conceived to be used by end users to perform a personalized data reduction to FRIDA data at their own computers.
+The DFP will be programmed in Python according to the software architecture of the GTC Data Factory.
+
+The DRP will recycle the DFP code partially, but will work on the common services package (Numina: https://github.com/guaix-ucm/numina) developed by Sergio Pascual (UCM). Numina will handle and execute the Reduction Recipes in the stand-alone versions of the data reduction pipelines being developed for different GTC instruments (EMIR, MEGARA and FRIDA). It includes functions and classes useful for all the pipelines: base classes for Recipes, plugin Application Programming Interface (API), etc. With Numina, a basic recipe execution program is provided, so that a user is able to run recipes by hand in his/her own laptop. The Command Line Interface (CLI) tool is in charge of loading the recipe, configure it using configuration files, and run it with available data in the disk. Based on the plugin architecture of the recipes, more complex recipe runners can be created without modifying the reduction recipes. The DRP will also have a complete set of tasks for step-by-step data reduction with manual and on-line helps.
+
+## Developers of FRIDA DFP and DRP
+
+- Sergio Pascual (software and documentation)
+- Nicolás Cardiel (software and documentation)
+- M. Carmen Eliche Moral (documentation)
+- Jesús Gallego Maestro (documentation)
