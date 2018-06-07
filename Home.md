@@ -18,4 +18,4 @@ FRIDA is being built by a team of scientists and engineers from a consortium of 
 The consortium is led by the Instituto de Astronomía of the Universidad Nacional Autónoma de México.
 FRIDA has two observing capabilities: diffraction-limited near infrared (NIR) imaging and integral field spectroscopy (IFS). The FRIDA integral field spectroscopy mode uses an image slicer.
 
-For more details, visit [http://www.astroscu.unam.mx/~alan/frida/]
+For more details, visit http://www.astroscu.unam.mx/~alan/frida/
