@@ -38,11 +38,11 @@ The FRIDA DFP and DRP shall be composed by a set of robust software tools and al
 The DFP will be executed at the GTC by telescope staff exclusively, whereas the DRP is conceived to be used by end users to perform a personalized data reduction to FRIDA data at their own computers.
 The DFP will be programmed in Python according to the software architecture of the GTC Data Factory.
 
-The DRP will recycle the DFP code partially, but will work on the common services package (Numina: https://github.com/guaix-ucm/numina) developed by Sergio Pascual (UCM). Numina will handle and execute the Reduction Recipes in the stand-alone versions of the data reduction pipelines being developed for different GTC instruments (EMIR, MEGARA and FRIDA). It includes functions and classes useful for all the pipelines: base classes for Recipes, plugin Application Programming Interface (API), etc. With Numina, a basic recipe execution program is provided, so that a user is able to run recipes by hand in his/her own laptop. The Command Line Interface (CLI) tool is in charge of loading the recipe, configure it using configuration files, and run it with available data in the disk. Based on the plugin architecture of the recipes, more complex recipe runners can be created without modifying the reduction recipes. The DRP will also have a complete set of tasks for step-by-step data reduction with manual and on-line helps.
+The DRP will recycle the DFP code partially, but will work on the common services package (Numina: https://github.com/guaix-ucm/numina) developed by Sergio Pascual, with the collaboration of Nicolás Cardiel (UCM). Numina will handle and execute the Reduction Recipes in the stand-alone versions of the data reduction pipelines being developed for different GTC instruments (EMIR, MEGARA and FRIDA). It includes functions and classes useful for all the pipelines: base classes for Recipes, plugin Application Programming Interface (API), etc. With Numina, a basic recipe execution program is provided, so that a user is able to run recipes by hand in his/her own laptop. The Command Line Interface (CLI) tool is in charge of loading the recipe, configure it using configuration files, and run it with available data in the disk. Based on the plugin architecture of the recipes, more complex recipe runners can be created without modifying the reduction recipes. The DRP will also have a complete set of tasks for step-by-step data reduction with manual and on-line helps.
 
 ## Developers of FRIDA DFP and DRP
 
+- Nicolás Cardiel (software and documentation, FRIDA co-investigator at UCM)
 - Sergio Pascual (software and documentation)
-- Nicolás Cardiel (software and documentation)
 - M. Carmen Eliche Moral (documentation)
-- Jesús Gallego Maestro (documentation)
+- Jesús Gallego Maestro (documentation, associated co-investigator at UCM)
